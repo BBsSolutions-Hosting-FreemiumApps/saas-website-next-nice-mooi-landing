@@ -4,6 +4,9 @@ Minimal, clean boilerplate intended for later refactoring.
 
 ## Stack
 
+![Uploading image.png…]()
+
+
 | Concern    | Choice                                  |
 | ---------- | --------------------------------------- |
 | Framework  | Next.js 15 (App Router, TypeScript)     |

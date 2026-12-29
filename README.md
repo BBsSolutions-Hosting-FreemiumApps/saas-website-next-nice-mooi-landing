@@ -4,7 +4,8 @@ Minimal, clean boilerplate intended for later refactoring.
 
 ## Stack
 
-![Uploading image.png…]()
+![Preview](preview.png)
+
 
 
 | Concern    | Choice                                  |
